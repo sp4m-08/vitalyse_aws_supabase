@@ -1,0 +1,15 @@
+# Ignore the node_modules directory
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore environment variables file
+.env
+
+# Ignore build output
+dist/
+build/
+
+# Ignore OS-generated files
+.DS_Store
